@@ -1,0 +1,124 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "category": "Electronics",
+      "price": 79.99,
+      "image": "https://via.placeholder.com/200?text=Wireless+Headphones",
+      "description": "High-quality wireless headphones with noise cancellation and 20-hour battery life.",
+      "rating": 4.5,
+      "reviews": 128
+    },
+    {
+      "id": 2,
+      "name": "USB-C Cable",
+      "category": "Electronics",
+      "price": 9.99,
+      "image": "https://via.placeholder.com/200?text=USB-C+Cable",
+      "description": "Durable USB-C charging cable, 6ft length, supports fast charging.",
+      "rating": 4.8,
+      "reviews": 256
+    },
+    {
+      "id": 3,
+      "name": "Organic Coffee",
+      "category": "Groceries",
+      "price": 12.99,
+      "image": "https://via.placeholder.com/200?text=Organic+Coffee",
+      "description": "Premium organic coffee beans, freshly roasted. 1kg bag.",
+      "rating": 4.7,
+      "reviews": 89
+    },
+    {
+      "id": 4,
+      "name": "Whole Wheat Bread",
+      "category": "Groceries",
+      "price": 3.99,
+      "image": "https://via.placeholder.com/200?text=Whole+Wheat+Bread",
+      "description": "Fresh whole wheat bread, baked daily. No preservatives.",
+      "rating": 4.6,
+      "reviews": 145
+    },
+    {
+      "id": 5,
+      "name": "T-Shirt",
+      "category": "Clothing",
+      "price": 19.99,
+      "image": "https://via.placeholder.com/200?text=T-Shirt",
+      "description": "100% cotton comfortable t-shirt. Available in multiple colors.",
+      "rating": 4.4,
+      "reviews": 201
+    },
+    {
+      "id": 6,
+      "name": "Jeans",
+      "category": "Clothing",
+      "price": 49.99,
+      "image": "https://via.placeholder.com/200?text=Jeans",
+      "description": "Classic denim jeans, durable and stylish. All sizes available.",
+      "rating": 4.5,
+      "reviews": 178
+    },
+    {
+      "id": 7,
+      "name": "Garden Gloves",
+      "category": "Home",
+      "price": 8.99,
+      "image": "https://via.placeholder.com/200?text=Garden+Gloves",
+      "description": "Waterproof garden gloves for all your gardening needs.",
+      "rating": 4.3,
+      "reviews": 92
+    },
+    {
+      "id": 8,
+      "name": "Plant Pot",
+      "category": "Home",
+      "price": 14.99,
+      "image": "https://via.placeholder.com/200?text=Plant+Pot",
+      "description": "12-inch ceramic plant pot with drainage holes. Stylish design.",
+      "rating": 4.6,
+      "reviews": 134
+    },
+    {
+      "id": 9,
+      "name": "Smart Watch",
+      "category": "Electronics",
+      "price": 199.99,
+      "image": "https://via.placeholder.com/200?text=Smart+Watch",
+      "description": "Feature-rich smartwatch with health tracking and notifications.",
+      "rating": 4.7,
+      "reviews": 342
+    },
+    {
+      "id": 10,
+      "name": "Desk Lamp",
+      "category": "Home",
+      "price": 29.99,
+      "image": "https://via.placeholder.com/200?text=Desk+Lamp",
+      "description": "LED desk lamp with adjustable brightness. Energy efficient.",
+      "rating": 4.5,
+      "reviews": 176
+    },
+    {
+      "id": 11,
+      "name": "Olive Oil",
+      "category": "Groceries",
+      "price": 15.99,
+      "image": "https://via.placeholder.com/200?text=Olive+Oil",
+      "description": "Extra virgin olive oil from local producers. 500ml bottle.",
+      "rating": 4.8,
+      "reviews": 156
+    },
+    {
+      "id": 12,
+      "name": "Casual Sneakers",
+      "category": "Clothing",
+      "price": 59.99,
+      "image": "https://via.placeholder.com/200?text=Casual+Sneakers",
+      "description": "Comfortable sneakers for everyday wear. Multiple colors available.",
+      "rating": 4.6,
+      "reviews": 234
+    }
+  ]
+}
